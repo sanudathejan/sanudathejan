@@ -11,8 +11,7 @@ I am a passionate Full-Stack Software Engineering student at the University of W
 - 👨‍💻 I’m currently focused on **Full-Stack Development** (Spring Boot & React)
 - 📱 Developing **ResiiDo**, a smart mobile-only apartment management platform
 - 🛡️ Preparing for **GSoC 2026** with a focus on **libssh**
-- 🎓 Completed a Full Stack Internship at **Codveda Technologies**
-- ⚡ Fun fact: I'm a huge fan of the **Porsche 911 GT3 RS**
+
 
 ---
 
