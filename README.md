@@ -31,15 +31,8 @@ I enjoy transforming real-world challenges into practical software solutions, de
 - Interested in scalable backend systems, REST APIs, system design and cloud technologies.
 - Based in Sri Lanka.
 
-## 02 / Experience & Education
 
-| Role | Organization | Period |
-| :--- | :--- | :--- |
-| Software Engineer Intern | Electricity Distribution Lanka (Pvt) Ltd | Aug 2026 – Present |
-| Full Stack Development Intern | Codveda Technologies | Feb 2026 – Mar 2026 |
-| Computer Science Undergraduate | University of Westminster | Third Year |
-
-## 03 / Tech Arsenal
+## 02 / Tech Arsenal
 
 <div align="left">
 
@@ -66,7 +59,7 @@ I enjoy transforming real-world challenges into practical software solutions, de
 
 </div>
 
-## 04 / Selected Work
+## 03 / Selected Work
 
 | Project | Description | Technologies |
 | :--- | :--- | :--- |
@@ -83,7 +76,7 @@ I enjoy transforming real-world challenges into practical software solutions, de
 - Relational database design
 - Version control, testing and collaborative development
 
-## 05 / GitHub Analytics
+## 04 / GitHub Analytics
 
 <div align="center">
   <img width="49%" src="https://github-readme-stats.vercel.app/api?username=sanudathejan&show_icons=true&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8&text_color=C9D1D9&rank_icon=github" alt="GitHub statistics" />
